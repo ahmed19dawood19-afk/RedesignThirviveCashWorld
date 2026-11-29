@@ -1,0 +1,10 @@
+{
+  "description": "Explore a dynamic isometric financial world to make informed decisions, simulate scenarios, and manage cash flow for businesses effectively.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
